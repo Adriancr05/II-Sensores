@@ -1,10 +1,10 @@
-# Práctica - Sensores del móvil (Interfaces Multimodales, parte 2)
+# Práctica 10 - Sensores del Móvil
 
 **Asignatura:** Interfaces Inteligentes  
 **Universidad:** Universidad de La Laguna  
 **Titulación:** Grado en Ingeniería Informática  
 **Curso:** 2026/2027  
-**Fecha:** 15 de diciembre de 2026
+**Fecha:** 11 de diciembre de 2026
 
 ## Índice
 
@@ -34,8 +34,6 @@ El enunciado completo está en [`Docs/Pract_Sensores-2025.pdf`](Docs/Pract_Senso
 ## Resultado final
 
 **Vídeo de demostración:** [`Media/Video.mp4`](Media/Video.mp4)
-
-![Valores de los sensores](Media/Screenshot_1.jpg)
 
 ## Requisitos y ejecución
 
