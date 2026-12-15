@@ -32,8 +32,7 @@ El proyecto genera dos aplicaciones Android:
 El enunciado completo está en [`Docs/Pract_Sensores-2025.pdf`](Docs/Pract_Sensores-2025.pdf).
 
 ## Resultado final
-
-**Vídeo de demostración:** [`Media/Video.mp4`](Media/Video.mp4)
+![`Media/Video.mp4`](Media/Video.mp4)
 
 ## Requisitos y ejecución
 
